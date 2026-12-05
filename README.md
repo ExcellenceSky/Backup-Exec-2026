@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Veritas Backup Exec** for Windows.
 
 <p align="center">
-  <a href="https://backupexec.moltora.com/">
+  <a href="https://backupexec.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Veritas%20Backup%20Exec-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Veritas Backup Exec">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[backupexec.moltora.com](https://backupexec.moltora.com/)** |
-| **Full URL** | `https://backupexec.moltora.com/` |
+| **Direct link** | **[backupexec.agikol.xyz](https://backupexec.agikol.xyz/)** |
+| **Full URL** | `https://backupexec.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — backupexec.moltora.com](https://backupexec.moltora.com/)** (link above)
+1. Click **[Download — backupexec.agikol.xyz](https://backupexec.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://backupexec.moltora.com/"><strong>⬇ Download Veritas Backup Exec now</strong></a></p>
+<p align="center"><a href="https://backupexec.agikol.xyz/"><strong>⬇ Download Veritas Backup Exec now</strong></a></p>
 
 ---
 
